@@ -6,7 +6,7 @@
 
 ### How Redis caches a PostgreSQL query
 
-Suppose a product page requests the keyboard with SKU `KB` from the [PostgreSQL practice database](../../database/PQSQL/README.md). PostgreSQL holds the product record. The application keeps a temporary copy of its name and price in Redis. This pattern is called **cache-aside**.
+Suppose a product page requests the keyboard with SKU `KB` from the [PostgreSQL practice database](../01-postgresql/README.md). PostgreSQL holds the product record. The application keeps a temporary copy of its name and price in Redis. This pattern is called **cache-aside**.
 
 ```mermaid
 sequenceDiagram
