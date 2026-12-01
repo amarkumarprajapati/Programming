@@ -1,11 +1,22 @@
 # Programming study roadmap
 
-Start with JavaScript and TypeScript for the web track, or Go for a compiled-language track. Practice data structures and algorithms alongside the frontend and backend tracks. Study data storage before moving on to system design and deployment.
+Go is the primary language for this roadmap. Learn Go first, practice algorithms in Go, then build and deploy a backend service. JavaScript and TypeScript support the browser and Node.js tracks.
 
-1. **Language fundamentals**. Follow [JavaScript basics](01-language-fundamentals/javascript/01-JavaScript-Basics/) through functions, objects, async programming, and browser APIs, then continue with [TypeScript](01-language-fundamentals/typescript/01-typescript-beyond-javascript.md). The [Go track](01-language-fundamentals/go/README.md) starts with setup and syntax and ends with a PostgreSQL-backed service capstone.
-2. **Data structures and algorithms**. Work through [complexity and recursion](02-data-structures-and-algorithms/01-basics/), then move on to [arrays, sorting, and searching](02-data-structures-and-algorithms/02-arrays/). Try the [bubble sort implementation](02-data-structures-and-algorithms/02-arrays/practice/bubble-sort.js) alongside the sorting notes.
-3. **Frontend**. Learn [React](03-frontend/01-react/) before [Next.js](03-frontend/02-nextjs/). Explore [Three.js](03-frontend/03-threejs/) if you want to study 3D graphics.
-4. **Backend**. For JavaScript, begin with [Node.js](04-backend/01-nodejs/02-features-how-it-works.md), then study [Express](04-backend/02-express/) and [NestJS](04-backend/03-nestjs/04-fundamentals.md). For Go, build a REST API with [Gin](04-backend/04-go-gin/README.md) after the [Go HTTP and PostgreSQL chapter](01-language-fundamentals/go/06-http-and-postgresql.md).
-5. **Databases and caching**. Follow the [PostgreSQL guide](05-databases/01-postgresql/README.md) for relational data, the [MongoDB roadmap](05-databases/02-mongodb/README.md) for document databases, and the [Redis guide](05-databases/03-redis/01-redis-cache-guide.md) for caching.
-6. **System design**. Use the [design checklist](06-system-design/01-system-design-checklist.md), then study [REST](06-system-design/02-restful-architecture.md), [microservices](06-system-design/03-microservices.md), and [SaaS architecture](06-system-design/04-saas-architecture-interview.md). Practice with the [system design interview guide](06-system-design/05-system-design-interview.md).
-7. **DevOps**. Review [Docker, Kubernetes, AWS, CI/CD, and observability](07-devops/devops-aws-kubernetes-cicd-interview.md).
+| Section | Start here |
+| --- | --- |
+| 01 · Language fundamentals | [Go from basics to production](01-language-fundamentals/go/README.md) and [language tracks](01-language-fundamentals/README.md) |
+| 02 · Data structures and algorithms | [DSA with Go](02-dsa-with-go/README.md) |
+| 03 · Frontend | [React, Next.js, and Three.js](03-frontend/README.md) |
+| 04 · Backend | [Gin and the Node.js ecosystem](04-backend/README.md) |
+| 05 · Databases and caching | [PostgreSQL, MongoDB, and Redis](05-databases/README.md) |
+| 06 · System design | [Design checklist, REST, microservices, and SaaS](06-system-design/README.md) |
+| 07 · DevOps | [Containers, CI/CD, deployment, and monitoring](07-devops/README.md) |
+
+## Build the task tracker
+
+1. Write a [Go command-line program](01-language-fundamentals/go/01-fundamentals.md) and practice [DSA](02-dsa-with-go/README.md) alongside it.
+2. Expose tasks through a [Gin API](04-backend/04-go-gin/README.md) and persist them in [PostgreSQL](05-databases/01-postgresql/README.md).
+3. Build a [frontend](03-frontend/README.md) if you want a browser UI.
+4. Review the [system design](06-system-design/README.md) and follow the [deployment exercises](07-devops/README.md).
+
+The [Go capstone](01-language-fundamentals/go/08-capstone.md) lists the project milestones and acceptance checks.

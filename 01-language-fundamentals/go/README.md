@@ -11,6 +11,8 @@ Follow the chapters in order. Each chapter builds part of a task tracker, beginn
 7. [Running a Go service in production](07-production.md)
 8. [Capstone project and acceptance checks](08-capstone.md)
 
+Continue with [files, streaming, and tooling](09-io-and-tooling.md) to add export and import commands to the capstone.
+
 More examples and exercises are available in the [official Go tutorials](https://go.dev/doc/tutorial/).
 
 Use [the Gin backend track](../../04-backend/04-go-gin/README.md) to build the capstone with a Go web framework.
