@@ -1,6 +1,6 @@
-# 04. Goroutines, channels, and cancellation
+# Context and worker pools
 
-A goroutine runs a function concurrently. An unbuffered channel coordinates a sender and receiver. A buffered channel holds up to its capacity, then senders wait. The goroutine responsible for sending should coordinate channel closure after the last send. Use a mutex when several goroutines share mutable state. Never access a map concurrently with writes unless access is synchronized.
+A context signals cancellation to work that should stop. A worker pool limits how many jobs run at once.
 
 ```go
 func worker(ctx context.Context, jobs <-chan int64, run func(context.Context, int64)) {
@@ -23,3 +23,5 @@ Import `context` for this worker. Let the caller launch a fixed number of worker
 Create a deadline with `context.WithTimeout` and defer the returned cancel function. In an HTTP handler, use the request context as the parent for service and database calls.
 
 **Practice.** Run two workers that process ten IDs. Verify normal completion after the producer closes the channel. Then cancel while the queue is full and verify that the producer and both workers exit.
+
+Next lesson → [HTTP routes and JSON](../09-HTTP-and-Databases/01-HTTP-Routes-and-JSON.md)

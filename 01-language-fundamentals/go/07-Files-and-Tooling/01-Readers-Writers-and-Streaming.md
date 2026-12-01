@@ -1,4 +1,4 @@
-# 09. Files, streaming, and tooling
+# Readers, writers, and streaming
 
 Use io.Reader and io.Writer so file, HTTP, and in-memory code can share a data-processing function. For a large task export, encode one record at a time instead of accumulating the full result in memory. Check every write error and close resources in the caller that opened them.
 
@@ -19,4 +19,4 @@ Each call to Encode writes one JSON value followed by a newline. For imports, lo
 
 **Practice.** Add an export command using the flag package. Test it with bytes.Buffer and an io.Writer that deliberately returns an error. For a command that replaces an existing export, write and close a temporary file before replacing the destination. Check the rename behavior on your target operating system.
 
-Run go fmt, go vet, and go test before sharing a project. Commit go.mod and go.sum when adding dependencies and review changes from go mod tidy.
+Next lesson → [Formatting and checking code](02-Formatting-and-Checking-Code.md)

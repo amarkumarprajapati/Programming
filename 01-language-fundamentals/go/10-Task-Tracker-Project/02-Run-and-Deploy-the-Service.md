@@ -1,4 +1,4 @@
-# 07. Running a Go service in production
+# Run and deploy the service
 
 - **Configuration.** Read the listen address and database connection settings at startup. Set development defaults where appropriate and fail on invalid settings. Pass credentials through your deployment environment and keep them out of logs.
 - **Timeouts.** Configure an `http.Server` with header, read, write, and idle timeouts suited to the service's request sizes and latency budget. Set deadlines for outbound HTTP and SQL calls.

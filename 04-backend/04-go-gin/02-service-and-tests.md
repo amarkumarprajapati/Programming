@@ -11,7 +11,7 @@
 1. Define a store with `Create(ctx context.Context, title string) (Task, error)` and `Get(ctx context.Context, id int64) (Task, error)`. Pass the store to `newRouter` and pass `c.Request.Context()` to each store call.
 2. Implement the store with `database/sql` and a PostgreSQL driver. Use `INSERT INTO tasks (title) VALUES ($1) RETURNING id, title, done` with `QueryRowContext`. Translate `sql.ErrNoRows` from the read query into a missing-task error.
 3. Return 201 with the stored task and a `Location` header after a successful insert. Return 200 for a retrieved task, 404 for a missing task, and 500 for unexpected store failures. Log internal errors outside the response body.
-4. Add the list and completion routes from the [Go capstone](../../01-language-fundamentals/go/08-capstone.md). Serve the Gin router as the handler of an `http.Server` to apply the [timeout and shutdown guidance](../../01-language-fundamentals/go/07-production.md).
+4. Add the list and completion routes from the [Go capstone](../../01-language-fundamentals/go/10-Task-Tracker-Project/01-Build-the-Task-Tracker.md). Serve the Gin router as the handler of an `http.Server` to apply the [timeout and shutdown guidance](../../01-language-fundamentals/go/10-Task-Tracker-Project/02-Run-and-Deploy-the-Service.md).
 
 [PostgreSQL study guide](../../05-databases/01-postgresql/README.md)
 
