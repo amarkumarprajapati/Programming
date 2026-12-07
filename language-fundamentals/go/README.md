@@ -1,56 +1,67 @@
-# Learn Go from scratch
+# Learn Go
 
-Open the numbered folders in order and work through their lessons by file number. Keep one practice module as you build a task tracker.
+Start with the first five lessons. Each one opens with basic Go syntax or a small example you can run. Copy one complete example into `main.go`, run `go run main.go`, then try the exercise.
 
-## 01. Go Basics
+1. [Your first program and data types](01-basics.md)
+2. [Conditions and loops](02-control-flow.md)
+3. [Write and call a function](03-functions.md)
+4. [Arrays, slices, and maps](04-collections.md)
+5. [Structs and methods](05-structs.md)
 
-1. [Your first Go program](01-Go-Basics/01-Your-First-Go-Program.md)
-2. [Variables and types](01-Go-Basics/02-Variables-and-Types.md)
-3. [Control flow and loops](01-Go-Basics/03-Control-Flow-and-Loops.md)
+Build a [shopping list](PRACTICE.md) to practice functions, slices, and structs. Keep [Go syntax](SYNTAX.md) handy as a reference.
 
-## 02. Functions and Errors
+## Continue after the basics
 
-1. [Parameters and return values](02-Functions-and-Errors/01-Parameters-and-Return-Values.md)
-2. [Returning and handling errors](02-Functions-and-Errors/02-Returning-and-Handling-Errors.md)
+### Core language
 
-## 03. Collections
+5. **Structs and methods** — [05-structs.md](05-structs.md)  
+   Group data and behavior. A method's receiver is the value it belongs to.
 
-1. [Arrays, slices, and maps](03-Collections/01-Arrays-Slices-and-Maps.md)
-2. [Strings, bytes, and runes](03-Collections/02-Strings-Bytes-and-Runes.md)
+6. **Pointers** — [06-pointers.md](06-pointers.md)  
+   Share and update a value. A pointer holds the address of that value.
 
-## 04. Structs and Interfaces
+7. **Interfaces** — [07-interfaces.md](07-interfaces.md)  
+   Small method sets. No `implements` keyword.
 
-1. [Structs, pointers, and methods](04-Structs-and-Interfaces/01-Structs-Pointers-and-Methods.md)
-2. [Interfaces and wrapped errors](04-Structs-and-Interfaces/02-Interfaces-and-Wrapped-Errors.md)
+8. **Errors** — [08-errors.md](08-errors.md)  
+   Errors are values. Wrap them so callers keep the cause.
 
-## 05. Packages and Generics
+9. **Packages** — [09-packages.md](09-packages.md)  
+   Split code across folders. Exported names start with a capital letter.
 
-1. [Modules and package layout](05-Packages-and-Generics/01-Modules-and-Package-Layout.md)
-2. [Generics](05-Packages-and-Generics/02-Generics.md)
+### Everyday backend
 
-## 06. Testing
+10. **JSON** — [10-json.md](10-json.md)  
+    Encode and decode structs.
 
-1. [Your first test](06-Testing/01-Your-First-Test.md)
-2. [Benchmarks, fuzzing, and races](06-Testing/02-Benchmarks-Fuzzing-and-Races.md)
+11. **HTTP** — [11-http.md](11-http.md)  
+    A JSON API in the standard library.
 
-## 07. Files and Tooling
+12. **Concurrency** — [12-concurrency.md](12-concurrency.md)  
+    Goroutines, channels, `WaitGroup`.
 
-1. [Readers, writers, and streaming](07-Files-and-Tooling/01-Readers-Writers-and-Streaming.md)
-2. [Formatting and checking code](07-Files-and-Tooling/02-Formatting-and-Checking-Code.md)
+### Advanced
 
-## 08. Concurrency
+13. **Generics** — [13-generics.md](13-generics.md)  
+    One function for many types, checked by the compiler.
 
-1. [Goroutines and channels](08-Concurrency/01-Goroutines-and-Channels.md)
-2. [Context and worker pools](08-Concurrency/02-Context-and-Worker-Pools.md)
+14. **Testing** — [14-testing.md](14-testing.md)  
+    `go test` and table-driven tests.
 
-## 09. HTTP and Databases
+15. **Advanced patterns** — [15-advanced.md](15-advanced.md)  
+    `context` cancellation, `select`, struct embedding, a worker pool.
 
-1. [HTTP routes and JSON](09-HTTP-and-Databases/01-HTTP-Routes-and-JSON.md)
-2. [PostgreSQL and transactions](09-HTTP-and-Databases/02-PostgreSQL-and-Transactions.md)
+## What to learn after this folder
 
-## 10. Task Tracker Project
+- **Project layout.** Commands in `cmd/`, libraries in internal packages. Start with one module, one `go.mod`.
+- **The standard library.** `net/http`, `encoding/json`, `context`, `database/sql`, `log/slog`, `time`, `os`.
+- **Modules.** `go get`, semantic versions, `go mod tidy`.
+- **A database.** `database/sql` plus a driver such as `pgx` for Postgres.
+- **A router** only when you need one. `chi` and `echo` are common choices. The standard library is enough at first.
+- **Context through every request.** Pass `r.Context()` into database and outbound HTTP calls so a cancelled request stops the work.
+- **Profiling.** `net/http/pprof` and `go test -bench`.
+- **Official tour.** https://go.dev/tour and https://go.dev/doc/effective_go
 
-1. [Build the task tracker](10-Task-Tracker-Project/01-Build-the-Task-Tracker.md)
-2. [Run and deploy the service](10-Task-Tracker-Project/02-Run-and-Deploy-the-Service.md)
+## Suggested pace
 
-After the collections and testing lessons, try [data structures and algorithms with Go](../../02-dsa-with-go/README.md). After HTTP and JSON, try the [Gin backend track](../../04-backend/04-go-gin/README.md).
+Read one lesson, then change a value in the sample and predict the new output. Go rejects unused local variables and imports. Check returned errors before using the result.
