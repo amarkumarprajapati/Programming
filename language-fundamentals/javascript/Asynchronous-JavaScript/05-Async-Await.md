@@ -35,7 +35,8 @@ Syntactic sugar over promises → write async code that reads like sync.
 
 ## Basics
 - `async` function **always returns a promise**.
-- `await` pauses the function until the promise settles (only inside `async`).
+- `await` can be used inside an async function or at the top level of an ES module. It resumes with the fulfilled value or throws the rejection reason.
+- If an error escapes an async function, the promise returned by that function rejects.
 
 ```js
 async function getUser() {
