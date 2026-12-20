@@ -1,6 +1,6 @@
 # PostgreSQL practice exercises
 
-Load [setup.sql](setup.sql) as described in the [learning guide](README.md#start-here). In each `psql` session, set `search_path` to `postgres_study, public`. Start with an unchanged seed dataset.
+Load [setup.sql](setup.sql) to create the practice database. In each `psql` session, set `search_path` to `postgres_study, public`. Start with an unchanged seed dataset.
 
 ## Find customers with no orders
 

@@ -1,6 +1,6 @@
 # Setup and SQL fundamentals
 
-Install [PostgreSQL for Windows](https://www.postgresql.org/download/windows/) with the server and command-line tools, or connect to an existing development server. `psql` is the terminal client. If PowerShell cannot find it, add the PostgreSQL installation's `bin` directory to your PATH or invoke `psql.exe` with its full path. Follow the [practice database setup](README.md#start-here), then use `\conninfo` to confirm the connection, `\dt postgres_study.*` to list tables, and `\d postgres_study.orders` to inspect columns and constraints.
+Install [PostgreSQL for Windows](https://www.postgresql.org/download/windows/) with the server and command-line tools, or connect to an existing development server. `psql` is the terminal client. If PowerShell cannot find it, add the PostgreSQL installation's `bin` directory to your PATH or invoke `psql.exe` with its full path. Follow the [practice database setup](setup.sql), then use `\conninfo` to confirm the connection, `\dt postgres_study.*` to list tables, and `\d postgres_study.orders` to inspect columns and constraints.
 
 ## How PostgreSQL organizes data
 

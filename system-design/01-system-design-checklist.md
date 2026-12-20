@@ -1,6 +1,6 @@
 # System Design Checklist (Mid-Level)
 
-> You already have deep notes: `Microservices.md`, `RESTfulArchitecture.md`, and 2 books. This file is the **interview framework** + core concepts to revise fast.
+> Deep notes live in `02-restful-architecture.md`, `03-microservices.md`, `04-saas-architecture-interview.md`, `05-system-design-interview.md`, and the daily folders (`caching/`, `databases-and-scaling/`, `messaging/`, `traffic-and-reliability/`). This file is the **interview framework** + core concepts to revise fast.
 
 ## The framework (use in every design round)
 1. **Clarify requirements** — functional + non-functional (scale, latency, availability).
